@@ -79,15 +79,15 @@ weights** under the same data, recipe and evaluation.
 ### Overall Pipeline
 
 ```mermaid
-flowchart TD
-    A["🖼️ Part I: KITTI-adapted<br/>MAE ViT-B encoder"] --> C["C3: TSformer-VO<br/>MAE initialisation"]
-    B["🎲 Random weights"] --> D["A-full: TSformer-VO<br/>from scratch"]
+flowchart LR
+    A["Part I: KITTI-adapted<br/>MAE ViT-B encoder"] --> C["C3: TSformer-VO<br/>MAE initialisation"]
+    B["Random weights"] --> D["A-full: TSformer-VO<br/>from scratch"]
     C --> E["Shared recipe<br/>2-frame clips · 192×640<br/>sequences 00, 02, 08, 09"]
     D --> E
     E --> F["Predict test sequences<br/>01, 03, 04, 06, 07, 10"]
     F --> G["Chain relative poses<br/>into a trajectory"]
     G --> H["7-DoF alignment<br/>(Umeyama)"]
-    H --> I["📊 Metrics<br/>t_err · r_err · ATE · RPE"]
+    H --> I["Metrics<br/>t_err · r_err · ATE · RPE"]
 
     style A fill:#fef9c3,stroke:#ca8a04,color:#111827
     style B fill:#e5e7eb,stroke:#6b7280,color:#111827
