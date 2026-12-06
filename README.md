@@ -64,13 +64,13 @@ weights** under the same data, recipe and evaluation.
 
 | Feature | Description |
 |:---|:---|
-| 🧠 MAE Weight Transfer | KITTI-adapted MAE encoder loaded into the spatial part of TSformer-VO |
-| ⏱️ Space–Time Attention | Divided temporal and spatial attention over two-frame clips |
-| 🟰 Matched Baseline | Scratch model with the same architecture, positions, data, recipe and seed |
-| 🔒 Blocked Validation | Last 10% of each training sequence, no near-copies of training clips |
-| 📏 Independent Evaluation | 7-DoF alignment; t_err, r_err, ATE, RPE; checked against the released paper model |
-| 🧭 Heading-Bias Analysis | Separates per-frame accuracy from accumulated drift |
-| 🎬 Trajectory Videos | Camera view next to growing trajectories of all models |
+|  MAE Weight Transfer | KITTI-adapted MAE encoder loaded into the spatial part of TSformer-VO |
+|  Space–Time Attention | Divided temporal and spatial attention over two-frame clips |
+|  Matched Baseline | Scratch model with the same architecture, positions, data, recipe and seed |
+|  Blocked Validation | Last 10% of each training sequence, no near-copies of training clips |
+|  Independent Evaluation | 7-DoF alignment; t_err, r_err, ATE, RPE; checked against the released paper model |
+|  Heading-Bias Analysis | Separates per-frame accuracy from accumulated drift |
+|  Trajectory Videos | Camera view next to growing trajectories of all models |
 
 ---
 
