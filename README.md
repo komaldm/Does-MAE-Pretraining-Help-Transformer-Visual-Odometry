@@ -38,11 +38,7 @@ Learned monocular visual odometry (VO) needs ground-truth camera poses, which ar
 collect, so models such as **TSformer-VO** are usually trained from scratch on only four labelled
 KITTI sequences. Its original authors reported that ImageNet-pretrained weights did not help.
 
-This repository presents **Part II** of the study. It takes the ViT-B encoder that was adapted to
-driving scenes with a Masked Autoencoder in
-**[Part I](https://github.com/komaldm/Reconstruction-of-Kitti-Raw-Sequence-with-Masked-Auto-Encoder-MAE-Self-Supervise-Model.)**,
-uses it to initialise TSformer-VO, and compares the result with the **same model trained from random
-weights** under the same data, recipe and evaluation.
+
 
 ### 🎯 Research Question
 
