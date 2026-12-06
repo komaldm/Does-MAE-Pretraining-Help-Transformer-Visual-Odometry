@@ -455,7 +455,6 @@ flowchart LR
 - **Six test sequences:** means depend strongly on single routes, as sequence 01 shows for the ATE.
 - **Three differences between the runs:** C3 differs from A-full in freezing and layer-wise decay as
   well as in initialisation.
-- **ImageNet and KITTI contributions not separated.**
 - **The scratch model was trained at one learning rate only.**
 
 ---
