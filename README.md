@@ -199,10 +199,6 @@ output layer, so the two networks are identical before their weights are set.
 │   ├── pose_utils.py            # Euler angles, pose chaining, normalisation
 │   ├── train_vo.py              # training
 │   ├── predict_vo.py            # test predictions and metrics
-│   ├── compare_runs.py          # tables comparing runs
-│   ├── measure_heading_bias.py  # per-frame heading bias and scatter
-│   ├── check_convention.py      # checks the Euler convention against the public code
-│   └── prepare_paper_ckpt.py    # converts the released TSformer-VO-1 checkpoint
 │
 ├── Visualizations/
 │   ├── plot_losses_Transformer.py
